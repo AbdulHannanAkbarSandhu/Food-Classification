@@ -97,6 +97,18 @@ https://universe.roboflow.com/myworkspace-awwul/ingredient-detection-d6nwz
  ```python train_model.py```
 ### Fine-tuning
 ```python finetune_model.py```
+
+Fine-tuning now runs a duplicate/class/split audit before importing TensorFlow. For a CPU-only validation of the committed dataset state, run:
+
+```bash
+python finetune_model.py --audit-only
+```
+
+When `train/`, `valid/`, and `test/` are materialized, run the reproducible training command with an explicit seed:
+
+```bash
+python finetune_model.py --data-root . --model best_model.h5 --output fine_tuned_model.keras --seed 42
+```
 ### Single Image Prediction
 ``` python predict.py --image path/to/image.jpg```
 ### Evaluate on Test Data
