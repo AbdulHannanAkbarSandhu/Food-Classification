@@ -77,7 +77,18 @@ constraints.txt
 numpy==2.0.*
 ml-dtypes>=0.3.0
 ```
-### On Linux/Windows, replace tensorflow-macos and tensorflow-metal with tensorflow==2.20.*.
+On Linux/Windows, replace `tensorflow-macos` and `tensorflow-metal` with `tensorflow==2.20.*`.
+
+### Validation
+
+The repository includes a dependency-free check for the committed class mapping and a Python compilation check. Run both with:
+
+```bash
+python -m unittest discover -s tests -v
+python -m compileall -q .
+```
+
+Training and inference require the TensorFlow dependencies above and the dataset/model artifacts; CI intentionally does not download those large assets.
 ### Usage
 ##### Download the data:
 https://universe.roboflow.com/myworkspace-awwul/ingredient-detection-d6nwz
