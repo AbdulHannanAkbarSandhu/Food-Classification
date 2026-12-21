@@ -1,0 +1,13 @@
+{
+  "model": {
+    "path": "best_model.h5",
+    "sha256": "02ea4d5f2864037edaa8b0f9d9182f604c1f459102c27c2ec79b91c4d5034991"
+  },
+  "class_mapping": {
+    "path": "class_names.json",
+    "sha256": "4d1e4f30e3c063d1aaa6694e6dd4aa361290c457b5283711c8cb642e8f124451"
+  },
+  "image_size": [224, 224],
+  "architecture": "EfficientNet-B0",
+  "reported_validation_accuracy": 0.86
+}
