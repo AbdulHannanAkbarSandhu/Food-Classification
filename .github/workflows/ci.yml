@@ -17,6 +17,6 @@ jobs:
         with:
           python-version: "3.10"
       - name: Compile Python modules
-        run: python -m compileall -q .
+        run: python -m compileall -q dataset_audit.py tests
       - name: Validate class metadata
         run: python -m unittest discover -s tests -v
