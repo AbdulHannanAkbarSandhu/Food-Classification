@@ -109,6 +109,8 @@ The model achieved strong accuracy across of around 86 % on validation and test 
 Grad-CAM visualizations confirmed the model was focusing on the correct regions of images (for example, highlighting fried chicken pieces or rice grains).
 Augmentation improved class balance, with previously weak classes such as Beijing Beef and Mango Chicken Pocket showing higher precision after retraining.
 
+See [MODEL_CARD.md](MODEL_CARD.md) for intended use and limitations. `model_manifest.json` records hashes for the committed model and class mapping so inference artifacts can be verified before use.
+
 ## References
 Roboflow Dataset: Food Calorie Estimation 
 README.dataset
